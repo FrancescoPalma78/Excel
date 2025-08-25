@@ -1,0 +1,15 @@
+=ROUND(RAND() * H2; 0)/10  //
+
+Beschreibung:
+
+Dummy-Werte mit Zufallsfaktor
+
+ZUFALLSZAHL()
+→ erzeugt eine Zahl zwischen 0 und 1 (z. B. 0.37 oder 0.92)
+
+ZUFALLSZAHL() * A1
+→ multipliziert diese Zufallszahl mit dem Originalwert in A1.
+Beispiel: Wenn A1 = 100 und ZUFALLSZAHL() = 0.37, dann ergibt das 37.
+
+RUNDEN(..., 0)
+→ rundet das Ergebnis auf eine ganze Zahl.
